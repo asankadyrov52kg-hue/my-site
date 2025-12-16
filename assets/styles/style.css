@@ -1,0 +1,228 @@
+body {
+  background-color: #757575;
+}
+header {
+  background-image: url(../images/Rectangle\ 2.jpg);
+  height: 181px;
+  padding: 35px 0;
+  color: #fff;
+}
+
+.header__container {
+  height: 111px;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+span {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: #666;
+}
+.container__top {
+  padding: 0 53px 0 86px;
+  height: 51px;
+  display: flex;
+  justify-content: space-between;
+}
+.header__nav {
+  display: flex;
+  gap: 60px;
+}
+.header__adres {
+  display: flex;
+}
+.adres__desk {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 154%;
+  letter-spacing: 0.01em;
+  text-align: right;
+  color: #fafafa;
+}
+.container__bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+.bottom__left {
+  display: flex;
+}
+.bottom__right {
+  display: flex;
+}
+.left__text {
+  margin: 0 35px 0 15px;
+}
+.bottom__number {
+  display: flex;
+  flex-direction: column;
+  margin: 0 20px 0 10px;
+}
+.bottom__btn {
+  padding: 0 32px;
+  border: 1px solid #bb8e34;
+  border-radius: 6px;
+  background: #bb8e34;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 117%;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #fafafa;
+}
+.bottom__btn + svg {
+  margin: 0 10px 0 30px;
+}
+/* header */
+/* section */
+.montaj__container {
+  position: relative;
+  background-image: url(../images/brooke-cagle-KriecpTIWgY-unsplash\ 1.jpg);
+  height: 654px;
+  padding: 42px 0 0 20px;
+}
+
+.montaj__sm-title {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: #666;
+}
+.montaj__title {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 111%;
+  letter-spacing: -3px;
+  text-transform: uppercase;
+  color: #bb8e34;
+  margin: 14px 0 55px 0;
+}
+.montaj__list {
+  padding-right: 15px;
+  width: 558px;
+  height: 109px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+.montaj__card-left {
+  width: 124px;
+  height: 109px;
+}
+.montaj__card-center {
+  width: 120px;
+  height: 109px;
+}
+.montaj__card-right {
+  width: 159px;
+  height: 109px;
+}
+.montaj__btn {
+  border-radius: 6px;
+  /* padding: 10px 15px; */
+  width: 207px;
+  height: 48px;
+  box-shadow: 0 4px 10px 0 rgba(102, 102, 102, 0.25);
+  background: #bb8e34;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+  letter-spacing: 0.01em;
+  color: #fff;
+}
+.montaj__desko {
+  padding: 14px 0;
+  border-radius: 6px;
+  width: 661px;
+  height: 78px;
+  box-shadow: 0 4px 10px 0 rgba(102, 102, 102, 0.25);
+  background: #fafafa;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  margin-top: 30px;
+}
+.montaj__desk {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 114%;
+  letter-spacing: 0.01em;
+  text-align: center;
+  color: #666;
+}
+.montaj__bottom {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 75%;
+  letter-spacing: 0.01em;
+  color: #757575;
+}
+.montaj__md-title {
+  margin: 70px 0 20px 0;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 2px;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: #666;
+}
+/* floor */
+.warm__floor {
+  position: relative;
+  height: 231px;
+  background-color: aqua;
+}
+.warm__container {
+  margin-top: 20px;
+  height: 211px;
+  background-color: #bb8e34;
+
+}
+.floor__container {
+  padding: 25px 0;
+  text-align: center;
+  height: 211px;
+  background: #fafafa;
+}
+.floor__title {
+  margin-bottom: 30px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #666;
+}
+.floor__list {
+  display: flex;
+  justify-content: space-around;
+  padding: 0 90px;
+  gap: 70px;
+}
+.floor__item {
+  width: 124px;
+  height: 109px;
+}
+.warm__svg {
+  position: absolute;
+left: 258px;
+/* top: 200px; */
+bottom: -15px;
+  
+}
